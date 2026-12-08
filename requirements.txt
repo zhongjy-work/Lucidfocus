@@ -1,0 +1,9 @@
+# Runtime dependencies. Versions are pinned for reproducible standalone builds.
+PySide6-Essentials==6.10.3
+opencv-python-headless==4.14.0.94
+numpy==2.5.5
+Pillow==11.3.0
+rawpy==0.25.1
+pillow-heif==1.1.1
+exifread==3.5.1
+onnxruntime==1.24.4
